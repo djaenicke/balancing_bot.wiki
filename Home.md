@@ -23,6 +23,12 @@ Key features include:
 * Headers for plugging in TB6612FNG
 * Headers for plugging in right and left motor encoders
 
+[Schematic](https://github.com/djaenicke/balancing_bot/blob/41e5f34220bc03c35a2c0e9c8d29720787a39e45/electrical/balancing_bot_shield.pdf)
+
+Eagle CAD Files:
+* [Schematic](https://github.com/djaenicke/balancing_bot/blob/41e5f34220bc03c35a2c0e9c8d29720787a39e45/electrical/balancing_bot_shield.sch)
+* [Board](https://github.com/djaenicke/balancing_bot/blob/41e5f34220bc03c35a2c0e9c8d29720787a39e45/electrical/balancing_bot_shield.brd)
+
 ### System Architecture
 
 ![](https://github.com/djaenicke/balancing_bot/blob/f881f2d4806caccab43f401a39ccf980747f5347/photos/system_diagram.PNG)
