@@ -5,7 +5,7 @@ Most mechatronics hobbyists are aware of the self balancing robots that others h
 # Hardware
 
 ### Mechanical
-The robot chassis consists of two 3-D printed plates that are connected with 60mm of brass standoffs. The bottom plate holds the Arduino Uno and serves as the attachment point for the motors. The top plate is used to mount a battery holder for two 186500 Lithium-ion cells. For a self balancing robot, it's important to have most of the mass located away from the axis of rotation.
+The robot chassis consists of two 3-D printed plates that are connected with 60mm of brass standoffs. The bottom plate holds the Arduino Uno and serves as the attachment point for the motors. The top plate is used to mount a battery holder for two 18650 Lithium-ion cells. For a self balancing robot, it's important to have most of the mass located away from the axis of rotation.
 
 ![CAD Assembly](https://github.com/djaenicke/balancing_bot/blob/4095a6a31e6157b14fdf790f87a9343cac48eba3/photos/cad_assembly.PNG)
 
