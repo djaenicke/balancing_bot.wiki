@@ -2,6 +2,9 @@
 
 Most mechatronics hobbyists are aware of the self balancing robots that others have built using Arduino and the MPU6050 inertial measurement unit. I happened to have all the parts to build one of these lying around, so I figured it would be a good way to freshen up my control systems skills.
 
+## Finished Design
+![Assembled Hardware](https://github.com/djaenicke/balancing_bot/blob/4095a6a31e6157b14fdf790f87a9343cac48eba3/photos/front.jpg)
+
 # Hardware
 
 ### Mechanical
@@ -29,9 +32,6 @@ Eagle CAD Files:
 * [Schematic](https://github.com/djaenicke/balancing_bot/blob/41e5f34220bc03c35a2c0e9c8d29720787a39e45/electrical/balancing_bot_shield.sch)
 * [Board](https://github.com/djaenicke/balancing_bot/blob/41e5f34220bc03c35a2c0e9c8d29720787a39e45/electrical/balancing_bot_shield.brd)
 
-### System Architecture
+# System Architecture
 
 ![](https://github.com/djaenicke/balancing_bot/blob/f881f2d4806caccab43f401a39ccf980747f5347/photos/system_diagram.PNG)
-
-
-![Assembled Hardware](https://github.com/djaenicke/balancing_bot/blob/4095a6a31e6157b14fdf790f87a9343cac48eba3/photos/front.jpg)
